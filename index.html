@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>演示 · 正在加载</title>
+<style>
+body{margin:0;display:grid;place-items:center;height:100vh;height:100dvh;font:16px system-ui;color:#242932;text-align:center}
+main{transform:translateY(-6vh)}section{display:none}
+i{display:block;width:34px;height:34px;border:3px solid #e5ebf3;border-top-color:#3879ea;border-radius:50%;margin:0 auto 20px;animation:spin .85s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+h1{font-size:19px;font-weight:500;margin:16px 0 8px}p{font-size:14px;color:#727982;margin:0 0 26px}button{font:inherit;color:#266bdd;background:#edf4ff;border:0;padding:10px 34px;border-radius:8px}
+</style><main aria-live="polite"><div><i></i>正在加载…</div>
+<section><svg viewBox="0 0 56 56" width="56" fill="none" stroke="#919aaa" stroke-width="3" stroke-linecap="round"><circle cx="28" cy="28" r="24"/><path d="M28 15V31M28 39v1"/></svg><h1>网络连接异常</h1><p>点击下方按钮可重新体验加载过程</p><button onclick="location.reload()">重新加载</button></section></main><footer style="position:fixed;bottom:8%;font-size:14px;color:#586478">网络状态演示 · 未检测实际网络</footer>
+<script>setTimeout(()=>{document.querySelector('div').hidden=true;document.querySelector('section').style.display='block';document.title='演示 · 网络连接异常'},3000)</script></html>
+
